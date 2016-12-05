@@ -21,6 +21,7 @@ If I decide to allow campaign creation, there will be a handful of tools availab
 * Log Ticket management
 * Creating documents that have permissions (so players could see them or not)
 * And more as I think of it.
+
 This would not, however, be designed as a Roll20 replacement. You will still need a tabletop (real or virtual) to play the game. Aggressive Mustard is designed to be a companion to tabletops.
 
 ## Wiki
