@@ -15,4 +15,9 @@ At this time, I'm not sure to what extent, but I'd like to allow you to use this
 
 Or it could be more complex and useful like having your Game Master (GM) create a campaign on the site and you join their game. This would allow you to create a character in that campaign and everyone in that campaign could see it. And the GM could make items. This approach requires a lot of infrastructure to be written though, and I'm not sure how appreciated this feature would be.
 
+## Wiki
+I won't be using any type of wiki software, but what I mean is documenting all available information in some way. So using this site, you could look up information on classes, races, items, skills, locations, monsters, etc. Ideally I'd like it to contain all currently available information and all new information going forward. 
+
+I might even try and parse some descriptions from the anime and/or light novels to add some extra stuff people could use. Hell, I might even try being creative and make stuff inspired by the setting. All of these things would be clearly marked as _fan creation_ or something, so if you want a purely vanilla experience you'd know not to use them.
+
 
